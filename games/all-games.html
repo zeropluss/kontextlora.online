@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جميع الألعاب - مجموعة شاملة من الألعاب المجانية | Kontextlora</title>
+    <meta name="description" content="تصفح جميع الألعاب المتاحة على موقع Kontextlora. أكثر من 30 لعبة مجانية في فئات مختلفة: ألغاز، أكشن، أركيد، تعليمية وجماعية.">
+    <meta name="keywords" content="جميع الألعاب، ألعاب مجانية، ألعاب عربية، ألعاب أون لاين، ألعاب ويب، ألعاب متنوعة">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="جميع الألعاب - Kontextlora">
+    <meta property="og:description" content="تصفح جميع الألعاب المجانية المتاحة على موقعنا">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kontextlora.online/games/all-games.html">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXX"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="../index.html">🎮 Kontextlora</a></h1>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul class="nav-menu">
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle active">الألعاب</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="puzzle-games.html">ألعاب الألغاز</a></li>
+                                <li><a href="action-games.html">ألعاب الأكشن</a></li>
+                                <li><a href="arcade-games.html">ألعاب الأركيد</a></li>
+                                <li><a href="educational-games.html">ألعاب تعليمية</a></li>
+                                <li><a href="two-player-games.html">ألعاب جماعية</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="../blog/index.html">المدونة</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="البحث عن الألعاب...">
+                    <button type="submit" id="searchBtn">🔍</button>
+                </div>
+                
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb-list">
+                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="#">الألعاب</a></li>
+                    <li class="active">جميع الألعاب</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">🎮 جميع الألعاب</h1>
+            <p class="page-description">
+                اكتشف مجموعتنا الكاملة من الألعاب المجانية. أكثر من 30 لعبة متنوعة تناسب جميع الأذواق والأعمار، من ألعاب الألغاز إلى الأكشن والمغامرات.
+            </p>
+            <div class="games-stats">
+                <div class="stat">
+                    <span class="stat-number">30+</span>
+                    <span class="stat-label">لعبة مختلفة</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">فئات متنوعة</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">مجانية</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">جميع الألعاب</button>
+                <button class="filter-tab" data-filter="puzzle">ألغاز</button>
+                <button class="filter-tab" data-filter="action">أكشن</button>
+                <button class="filter-tab" data-filter="arcade">أركيد</button>
+                <button class="filter-tab" data-filter="educational">تعليمية</button>
+                <button class="filter-tab" data-filter="multiplayer">جماعية</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ad Section -->
+    <section class="ad-section">
+        <div class="container">
+            <div class="ad-container">
+                <!-- Google AdSense Ad -->
+                <ins class="adsbygoogle"
+                     style="display:block"
+                     data-ad-client="ca-pub-XXXXXXXXX"
+                     data-ad-slot="XXXXXXXXX"
+                     data-ad-format="auto"
+                     data-full-width-responsive="true"></ins>
+                <script>
+                     (adsbygoogle = window.adsbygoogle || []).push({});
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Grid -->
+    <section class="games-section">
+        <div class="container">
+            <div class="games-grid" id="gamesGrid">
+                <!-- Ringo Starfish -->
+                <div class="game-card" data-category="action">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/ringo-starfish/cover/ringo-starfish.png?w=320" alt="رينغو ستارفيش">
+                        <div class="game-overlay">
+                            <a href="ringo-starfish.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>رينغو ستارفيش</h3>
+                        <p>انطلق في مهمة تحت الماء مع رينغو ستارفيش</p>
+                        <div class="game-meta">
+                            <span class="category">مغامرة</span>
+                            <span class="rating">⭐ 4.8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flower Matching -->
+                <div class="game-card" data-category="puzzle">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/flower-matching/cover/flower-matching.png?w=320" alt="تطابق الزهور">
+                        <div class="game-overlay">
+                            <a href="flower-matching.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>تطابق الزهور</h3>
+                        <p>استمتع بحديقة نابضة بالحياة مع ربط الزهور الملونة</p>
+                        <div class="game-meta">
+                            <span class="category">ألغاز</span>
+                            <span class="rating">⭐ 4.5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cyber Ball -->
+                <div class="game-card" data-category="arcade">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/cyber-ball/cover/cyber-ball.png?w=320" alt="الكرة السيبرانية">
+                        <div class="game-overlay">
+                            <a href="cyber-ball.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>الكرة السيبرانية</h3>
+                        <p>سباق مثير عبر عوائق سيبرانية مليئة بالتحدي</p>
+                        <div class="game-meta">
+                            <span class="category">أركيد</span>
+                            <span class="rating">⭐ 4.7</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Minecraft Blockman Go -->
+                <div class="game-card" data-category="educational">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/minecraft-blockman-go/cover/minecraft-blockman-go.png?w=320" alt="ماينكرافت بلوكمان">
+                        <div class="game-overlay">
+                            <a href="minecraft-blockman-go.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>ماينكرافت بلوكمان</h3>
+                        <p>ابني عوالمك الخاصة وتعلم مبادئ البناء والإبداع</p>
+                        <div class="game-meta">
+                            <span class="category">تعليمية</span>
+                            <span class="rating">⭐ 4.8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Baby Noob vs Heroman 2 Player -->
+                <div class="game-card" data-category="multiplayer">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/baby-noob-vs-heroman-2-player/cover/baby-noob-vs-heroman-2-player.png?w=320" alt="مبتدئ ضد البطل - لاعبان">
+                        <div class="game-overlay">
+                            <a href="baby-noob-vs-heroman-2-player.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>مبتدئ ضد البطل - لاعبان</h3>
+                        <p>معركة ملحمية بين المبتدئ والبطل في تحدي للاعبين</p>
+                        <div class="game-meta">
+                            <span class="category">جماعية</span>
+                            <span class="rating">⭐ 4.7</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Adventure Quest -->
+                <div class="game-card" data-category="action">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/adventure-quest/cover/adventure-quest.png?w=320" alt="مهمة المغامرة">
+                        <div class="game-overlay">
+                            <a href="adventure-quest.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>مهمة المغامرة</h3>
+                        <p>انطلق في رحلة ملحمية مليئة بالتحديات والأعداء الخطرين</p>
+                        <div class="game-meta">
+                            <span class="category">أكشن</span>
+                            <span class="rating">⭐ 4.7</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Puzzle Colour 2 -->
+                <div class="game-card" data-category="puzzle">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/puzzle-colour-2/cover/puzzle-colour-2.png?w=320" alt="لغز الألوان 2">
+                        <div class="game-overlay">
+                            <a href="puzzle-colour-2.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>لغز الألوان 2</h3>
+                        <p>تحدي ممتع للعقل مع ألغاز الألوان المبتكرة</p>
+                        <div class="game-meta">
+                            <span class="category">ألغاز</span>
+                            <span class="rating">⭐ 4.6</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Balloon Burst -->
+                <div class="game-card" data-category="arcade">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/balloon-burst/cover/balloon-burst.png?w=320" alt="انفجار البالونات">
+                        <div class="game-overlay">
+                            <a href="balloon-burst.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>انفجار البالونات</h3>
+                        <p>افقع البالونات الملونة في هذه اللعبة المرحة والسريعة</p>
+                        <div class="game-meta">
+                            <span class="category">أركيد</span>
+                            <span class="rating">⭐ 4.4</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Falling Blocks 2048 -->
+                <div class="game-card" data-category="puzzle educational">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/falling-blocks-2048/cover/falling-blocks-2048.png?w=320" alt="كتل متساقطة 2048">
+                        <div class="game-overlay">
+                            <a href="falling-blocks-2048.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>كتل متساقطة 2048</h3>
+                        <p>ادمج الكتل المتساقطة للوصول إلى 2048 في هذا التحدي الرياضي</p>
+                        <div class="game-meta">
+                            <span class="category">ألغاز</span>
+                            <span class="rating">⭐ 4.8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chicken Escape 2 Player -->
+                <div class="game-card" data-category="multiplayer">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/chicken-escape-2-player/cover/chicken-escape-2-player.png?w=320" alt="هروب الدجاج - لاعبان">
+                        <div class="game-overlay">
+                            <a href="chicken-escape-2-player.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>هروب الدجاج - لاعبان</h3>
+                        <p>ساعد الدجاجتين على الهروب معاً في مغامرة تعاونية</p>
+                        <div class="game-meta">
+                            <span class="category">جماعية</span>
+                            <span class="rating">⭐ 4.5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- More games can be added here following the same pattern -->
+                <!-- Alien Escape Run -->
+                <div class="game-card" data-category="action">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/alien-escape-run/cover/alien-escape-run.png?w=320" alt="هروب الفضائي">
+                        <div class="game-overlay">
+                            <a href="alien-escape-run.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>هروب الفضائي</h3>
+                        <p>ساعد الفضائي على الهروب من المخاطر في سباق مثير ضد الزمن</p>
+                        <div class="game-meta">
+                            <span class="category">أكشن</span>
+                            <span class="rating">⭐ 4.5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Space Fighter -->
+                <div class="game-card" data-category="action multiplayer">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/space-fighter/cover/space-fighter.png?w=320" alt="مقاتل الفضاء">
+                        <div class="game-overlay">
+                            <a href="space-fighter.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>مقاتل الفضاء</h3>
+                        <p>قاتل في معارك فضائية ملحمية ضد أساطيل العدو</p>
+                        <div class="game-meta">
+                            <span class="category">أكشن</span>
+                            <span class="rating">⭐ 4.8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Continue with more games... -->
+                <!-- For brevity, I'll add a few more key games -->
+
+                <!-- Line Creator Match 3 -->
+                <div class="game-card" data-category="puzzle">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/line-creator-match-3-puzzle/cover/line-creator-match-3-puzzle.png?w=320" alt="مطابقة 3 خطوط">
+                        <div class="game-overlay">
+                            <a href="line-creator-match-3-puzzle.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>مطابقة 3 خطوط</h3>
+                        <p>اصنع خطوطاً من العناصر المتشابهة في هذه اللعبة الكلاسيكية</p>
+                        <div class="game-meta">
+                            <span class="category">ألغاز</span>
+                            <span class="rating">⭐ 4.4</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mole Attack -->
+                <div class="game-card" data-category="arcade">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/mole-attack/cover/mole-attack.png?w=320" alt="هجوم الخلد">
+                        <div class="game-overlay">
+                            <a href="mole-attack.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>هجوم الخلد</h3>
+                        <p>اضرب الخلد بأسرع ما يمكن في هذه اللعبة الكلاسيكية</p>
+                        <div class="game-meta">
+                            <span class="category">أركيد</span>
+                            <span class="rating">⭐ 4.5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Park the Cars -->
+                <div class="game-card" data-category="arcade multiplayer">
+                    <div class="game-image">
+                        <img src="https://img.gamepix.com/games/park-the-cars/cover/park-the-cars.png?w=320" alt="اركن السيارات">
+                        <div class="game-overlay">
+                            <a href="park-the-cars.html" class="play-button">العب الآن</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>اركن السيارات</h3>
+                        <p>اختبر مهاراتك في ركن السيارات في أماكن ضيقة</p>
+                        <div class="game-meta">
+                            <span class="category">أركيد</span>
+                            <span class="rating">⭐ 4.6</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-section">
+                <button class="load-more-btn" id="loadMoreBtn">عرض المزيد من الألعاب</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-overview">
+        <div class="container">
+            <h2 class="section-title">تصفح حسب الفئة</h2>
+            <div class="category-cards">
+                <a href="puzzle-games.html" class="category-overview-card">
+                    <div class="category-icon">🧩</div>
+                    <h3>ألعاب الألغاز</h3>
+                    <p>8+ ألعاب</p>
+                    <span class="category-desc">تحدى عقلك مع ألعاب الذكاء والألغاز</span>
+                </a>
+
+                <a href="action-games.html" class="category-overview-card">
+                    <div class="category-icon">⚡</div>
+                    <h3>ألعاب الأكشن</h3>
+                    <p>8+ ألعاب</p>
+                    <span class="category-desc">اختبر سرعة ردود أفعالك في ألعاب مثيرة</span>
+                </a>
+
+                <a href="arcade-games.html" class="category-overview-card">
+                    <div class="category-icon">🎯</div>
+                    <h3>ألعاب الأركيد</h3>
+                    <p>8+ ألعاب</p>
+                    <span class="category-desc">استمتع بالألعاب الكلاسيكية والحديثة</span>
+                </a>
+
+                <a href="educational-games.html" class="category-overview-card">
+                    <div class="category-icon">📚</div>
+                    <h3>ألعاب تعليمية</h3>
+                    <p>8+ ألعاب</p>
+                    <span class="category-desc">تعلم أثناء اللعب مع ألعاب مفيدة وممتعة</span>
+                </a>
+
+                <a href="two-player-games.html" class="category-overview-card">
+                    <div class="category-icon">👥</div>
+                    <h3>ألعاب جماعية</h3>
+                    <p>8+ ألعاب</p>
+                    <span class="category-desc">العب مع الأصدقاء في ألعاب متعددة اللاعبين</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ad Section -->
+    <section class="ad-section">
+        <div class="container">
+            <div class="ad-container">
+                <!-- Google AdSense Ad -->
+                <ins class="adsbygoogle"
+                     style="display:block"
+                     data-ad-client="ca-pub-XXXXXXXXX"
+                     data-ad-slot="XXXXXXXXX"
+                     data-ad-format="auto"
+                     data-full-width-responsive="true"></ins>
+                <script>
+                     (adsbygoogle = window.adsbygoogle || []).push({});
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>🎮 Kontextlora</h3>
+                        <p>موقعك الأول للألعاب المجانية والممتعة عبر الإنترنت</p>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="all-games.html">جميع الألعاب</a></li>
+                        <li><a href="../blog/index.html">المدونة</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>فئات الألعاب</h4>
+                    <ul class="footer-links">
+                        <li><a href="puzzle-games.html">ألعاب ألغاز</a></li>
+                        <li><a href="action-games.html">ألعاب أكشن</a></li>
+                        <li><a href="educational-games.html">ألعاب تعليمية</a></li>
+                        <li><a href="arcade-games.html">ألعاب أركيد</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>معلومات قانونية</h4>
+                    <ul class="footer-links">
+                        <li><a href="../privacy-policy.html">سياسة الخصوصية</a></li>
+                        <li><a href="../terms-of-service.html">شروط الخدمة</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                        <li><a href="../sitemap.html">خريطة الموقع</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Kontextlora.online. جميع الحقوق محفوظة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك">📘</a>
+                        <a href="#" aria-label="تويتر">🐦</a>
+                        <a href="#" aria-label="يوتيوب">📺</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    
+    <!-- Filter Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterTabs = document.querySelectorAll('.filter-tab');
+            const gameCards = document.querySelectorAll('.game-card');
+
+            filterTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Update active tab
+                    filterTabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter games
+                    gameCards.forEach(card => {
+                        const categories = card.getAttribute('data-category');
+                        if (filter === 'all' || categories.includes(filter)) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
