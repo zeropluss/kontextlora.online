@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونة Kontextlora - آخر أخبار الألعاب ونصائح اللعب</title>
+    <meta name="description" content="اكتشف أحدث أخبار الألعاب، نصائح اللعب، مراجعات الألعاب، وأفضل الاستراتيجيات في مدونة Kontextlora">
+    <meta name="keywords" content="مدونة ألعاب، أخبار ألعاب، نصائح لعب، مراجعات ألعاب، استراتيجيات">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXX"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="../index.html">🎮 Kontextlora</a></h1>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul class="nav-menu">
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">الألعاب</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="../games/puzzle-games.html">ألعاب الألغاز</a></li>
+                                <li><a href="../games/action-games.html">ألعاب الأكشن</a></li>
+                                <li><a href="../games/arcade-games.html">ألعاب الأركيد</a></li>
+                                <li><a href="../games/educational-games.html">ألعاب تعليمية</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="index.html" class="active">المدونة</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="البحث في المدونة...">
+                    <button type="submit" id="searchBtn">🔍</button>
+                </div>
+                
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" style="background: var(--background-light); padding: 1rem 0;">
+        <div class="container">
+            <ol style="display: flex; list-style: none; gap: 0.5rem; margin: 0;">
+                <li><a href="../index.html" style="color: var(--text-secondary);">الرئيسية</a></li>
+                <li style="color: var(--text-light);">←</li>
+                <li style="color: var(--primary-color); font-weight: 600;">المدونة</li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Blog Hero -->
+    <section style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: white; padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem; color: white;">مدونة Kontextlora</h1>
+            <p style="font-size: 1.25rem; color: rgba(255, 255, 255, 0.9); max-width: 600px; margin: 0 auto;">
+                اكتشف أحدث أخبار عالم الألعاب، نصائح وحيل الخبراء، ومراجعات شاملة لأفضل الألعاب
+            </p>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section style="padding: 2rem 0; background: var(--background-light);">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <button onclick="filterPosts('all')" class="category-filter active" data-category="all" style="background: var(--primary-color); color: white; border: none; padding: 0.5rem 1rem; border-radius: var(--radius); cursor: pointer;">جميع المقالات</button>
+                <button onclick="filterPosts('news')" class="category-filter" data-category="news" style="background: var(--background); color: var(--text-primary); border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: var(--radius); cursor: pointer;">أخبار</button>
+                <button onclick="filterPosts('tips')" class="category-filter" data-category="tips" style="background: var(--background); color: var(--text-primary); border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: var(--radius); cursor: pointer;">نصائح</button>
+                <button onclick="filterPosts('reviews')" class="category-filter" data-category="reviews" style="background: var(--background); color: var(--text-primary); border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: var(--radius); cursor: pointer;">مراجعات</button>
+                <button onclick="filterPosts('education')" class="category-filter" data-category="education" style="background: var(--background); color: var(--text-primary); border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: var(--radius); cursor: pointer;">تعليمية</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section style="padding: 3rem 0;">
+        <div class="container">
+            <div class="blog-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                
+                <!-- Article 1 -->
+                <article class="blog-card" data-category="news" style="background: var(--background); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 200px; overflow: hidden; background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));">
+                        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">🎮</div>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1rem; font-size: 0.875rem;">
+                            <span style="color: var(--primary-color); font-weight: 600;">أخبار</span>
+                            <span style="color: var(--text-light);">24 أغسطس 2024</span>
+                        </div>
+                        <h3 style="margin-bottom: 1rem; font-size: 1.25rem;"><a href="gaming-trends-2024.html" style="color: var(--text-primary); text-decoration: none;">أحدث اتجاهات الألعاب في 2024</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 1rem; line-height: 1.6;">
+                            اكتشف أبرز التطورات في صناعة الألعاب والتقنيات الجديدة التي ستشكل مستقبل اللعب في العام الجديد...
+                        </p>
+                        <a href="gaming-trends-2024.html" style="color: var(--primary-color); font-weight: 600; text-decoration: none; font-size: 0.875rem;">اقرأ المزيد ←</a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="blog-card" data-category="tips" style="background: var(--background); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 200px; overflow: hidden; background: linear-gradient(45deg, var(--secondary-color), var(--accent-color));">
+                        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">🧠</div>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1rem; font-size: 0.875rem;">
+                            <span style="color: var(--secondary-color); font-weight: 600;">نصائح</span>
+                            <span style="color: var(--text-light);">22 أغسطس 2024</span>
+                        </div>
+                        <h3 style="margin-bottom: 1rem; font-size: 1.25rem;"><a href="brain-games-benefits.html" style="color: var(--text-primary); text-decoration: none;">فوائد ألعاب الذكاء على الصحة العقلية</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 1rem; line-height: 1.6;">
+                            تعرف على كيفية تأثير ألعاب الألغاز والذكاء إيجابياً على قدراتك العقلية وتطوير مهارات التفكير...
+                        </p>
+                        <a href="brain-games-benefits.html" style="color: var(--primary-color); font-weight: 600; text-decoration: none; font-size: 0.875rem;">اقرأ المزيد ←</a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="blog-card" data-category="education" style="background: var(--background); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 200px; overflow: hidden; background: linear-gradient(45deg, var(--accent-color), var(--warning));">
+                        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">👨‍👩‍👧‍👦</div>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1rem; font-size: 0.875rem;">
+                            <span style="color: var(--accent-color); font-weight: 600;">تعليمية</span>
+                            <span style="color: var(--text-light);">20 أغسطس 2024</span>
+                        </div>
+                        <h3 style="margin-bottom: 1rem; font-size: 1.25rem;"><a href="best-educational-games.html" style="color: var(--text-primary); text-decoration: none;">أفضل الألعاب التعليمية للأطفال</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 1rem; line-height: 1.6;">
+                            دليل شامل لأفضل الألعاب التعليمية التي تساعد الأطفال على التعلم بطريقة ممتعة وتفاعلية...
+                        </p>
+                        <a href="best-educational-games.html" style="color: var(--primary-color); font-weight: 600; text-decoration: none; font-size: 0.875rem;">اقرأ المزيد ←</a>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="blog-card" data-category="tips" style="background: var(--background); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 200px; overflow: hidden; background: linear-gradient(45deg, var(--primary-color), var(--accent-color));">
+                        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">🎯</div>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1rem; font-size: 0.875rem;">
+                            <span style="color: var(--secondary-color); font-weight: 600;">نصائح</span>
+                            <span style="color: var(--text-light);">18 أغسطس 2024</span>
+                        </div>
+                        <h3 style="margin-bottom: 1rem; font-size: 1.25rem;"><a href="choose-right-game.html" style="color: var(--text-primary); text-decoration: none;">كيفية اختيار اللعبة المناسبة لك</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 1rem; line-height: 1.6;">
+                            نصائح مهمة لاختيار الألعاب المناسبة لشخصيتك واهتماماتك للحصول على أفضل تجربة ترفيهية...
+                        </p>
+                        <a href="choose-right-game.html" style="color: var(--primary-color); font-weight: 600; text-decoration: none; font-size: 0.875rem;">اقرأ المزيد ←</a>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="blog-card" data-category="reviews" style="background: var(--background); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 200px; overflow: hidden; background: linear-gradient(45deg, var(--secondary-color), var(--primary-color));">
+                        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">⭐</div>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1rem; font-size: 0.875rem;">
+                            <span style="color: var(--warning); font-weight: 600;">مراجعات</span>
+                            <span style="color: var(--text-light);">16 أغسطس 2024</span>
+                        </div>
+                        <h3 style="margin-bottom: 1rem; font-size: 1.25rem;"><a href="multiplayer-games-guide.html" style="color: var(--text-primary); text-decoration: none;">الألعاب متعددة اللاعبين: دليل شامل</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 1rem; line-height: 1.6;">
+                            مراجعة شاملة لأفضل الألعاب متعددة اللاعبين ونصائح للعب الجماعي والتعاون مع الفريق...
+                        </p>
+                        <a href="multiplayer-games-guide.html" style="color: var(--primary-color); font-weight: 600; text-decoration: none; font-size: 0.875rem;">اقرأ المزيد ←</a>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="blog-card" data-category="tips" style="background: var(--background); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 200px; overflow: hidden; background: linear-gradient(45deg, var(--danger), var(--warning));">
+                        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">🔒</div>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1rem; font-size: 0.875rem;">
+                            <span style="color: var(--secondary-color); font-weight: 600;">نصائح</span>
+                            <span style="color: var(--text-light);">14 أغسطس 2024</span>
+                        </div>
+                        <h3 style="margin-bottom: 1rem; font-size: 1.25rem;"><a href="online-gaming-safety.html" style="color: var(--text-primary); text-decoration: none;">نصائح الأمان أثناء اللعب عبر الإنترنت</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 1rem; line-height: 1.6;">
+                            دليل شامل للحفاظ على أمانك وخصوصيتك أثناء اللعب عبر الإنترنت وحماية معلوماتك الشخصية...
+                        </p>
+                        <a href="online-gaming-safety.html" style="color: var(--primary-color); font-weight: 600; text-decoration: none; font-size: 0.875rem;">اقرأ المزيد ←</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Load More Button -->
+            <div style="text-align: center; margin-top: 3rem;">
+                <button onclick="loadMorePosts()" style="background: var(--primary-color); color: white; border: none; padding: 1rem 2rem; border-radius: var(--radius-lg); cursor: pointer; font-size: 1rem; font-weight: 600; transition: var(--transition);">
+                    عرض المزيد من المقالات
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section style="background: var(--primary-color); color: white; padding: 3rem 0;">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 style="color: white; margin-bottom: 1rem; font-size: 2rem;">اشترك في النشرة الإخبارية</h2>
+                <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 2rem; font-size: 1.125rem;">
+                    احصل على أحدث أخبار الألعاب ونصائح اللعب مباشرة في بريدك الإلكتروني
+                </p>
+                <div style="max-width: 400px; margin: 0 auto; display: flex; gap: 0.5rem;">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" style="flex: 1; padding: 1rem; border: none; border-radius: var(--radius); font-family: inherit;">
+                    <button style="background: var(--secondary-color); color: white; border: none; padding: 1rem 1.5rem; border-radius: var(--radius); cursor: pointer; font-weight: 600;">اشترك</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>🎮 Kontextlora</h3>
+                        <p>موقعك الأول للألعاب المجانية والممتعة عبر الإنترنت</p>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="../games/all-games.html">جميع الألعاب</a></li>
+                        <li><a href="index.html">المدونة</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>فئات المقالات</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="filterPosts('news')">أخبار</a></li>
+                        <li><a href="#" onclick="filterPosts('tips')">نصائح</a></li>
+                        <li><a href="#" onclick="filterPosts('reviews')">مراجعات</a></li>
+                        <li><a href="#" onclick="filterPosts('education')">تعليمية</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>معلومات قانونية</h4>
+                    <ul class="footer-links">
+                        <li><a href="../privacy-policy.html">سياسة الخصوصية</a></li>
+                        <li><a href="../terms-of-service.html">شروط الخدمة</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                        <li><a href="../sitemap.html">خريطة الموقع</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Kontextlora.online. جميع الحقوق محفوظة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك">📘</a>
+                        <a href="#" aria-label="تويتر">🐦</a>
+                        <a href="#" aria-label="يوتيوب">📺</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    
+    <!-- Blog-specific JavaScript -->
+    <script>
+        function filterPosts(category) {
+            const posts = document.querySelectorAll('.blog-card');
+            const filters = document.querySelectorAll('.category-filter');
+            
+            // Update active filter
+            filters.forEach(filter => {
+                filter.classList.remove('active');
+                filter.style.background = 'var(--background)';
+                filter.style.color = 'var(--text-primary)';
+            });
+            
+            const activeFilter = document.querySelector(`[data-category="${category}"]`);
+            activeFilter.classList.add('active');
+            activeFilter.style.background = 'var(--primary-color)';
+            activeFilter.style.color = 'white';
+            
+            // Filter posts
+            posts.forEach(post => {
+                if (category === 'all' || post.dataset.category === category) {
+                    post.style.display = 'block';
+                    post.style.animation = 'fadeIn 0.5s ease-in-out';
+                } else {
+                    post.style.display = 'none';
+                }
+            });
+        }
+
+        function loadMorePosts() {
+            // In a real implementation, this would load more posts via AJAX
+            alert('سيتم إضافة المزيد من المقالات قريباً!');
+        }
+
+        // Add hover effects
+        document.querySelectorAll('.blog-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-4px)';
+                this.style.boxShadow = 'var(--shadow-xl)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'var(--shadow)';
+            });
+        });
+    </script>
+</body>
+</html>
