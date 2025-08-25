@@ -87,6 +87,91 @@
     <priority>0.8</priority>
   </url>
   
+  <!-- New English Blog Articles for AdSense -->
+  <url>
+    <loc>https://kontextlora.online/blog/mobile-gaming-trends-2025.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/ai-revolution-gaming-2024.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/cloud-gaming-vs-traditional-2024.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/essential-gaming-tips-from-pros.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/vr-gaming-market-explosion-2024.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/psychology-of-gaming-cognitive-benefits.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/competitive-gaming-guide-beginners.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/cross-platform-gaming-guide-2024.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/gaming-wellness-health-guide.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/blockchain-web3-gaming-future.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/gaming-monetization-models-2024.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.online/blog/ultimate-gaming-setup-guide-2024.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
   <!-- Game Pages -->
   <url>
     <loc>https://kontextlora.online/games/ringo-starfish.html</loc>
